@@ -1,0 +1,25 @@
+{
+  "name": "telemetry-pattern",
+  "version": "0.1.0",
+  "description": "Telemetry Pattern hook for Claude Code — PostToolUse live aggregate metrics (counts, errors, latency p50/p95) with CLI dashboard",
+  "author": "Vassa",
+  "license": "MIT",
+  "keywords": [
+    "claude-code",
+    "hooks",
+    "telemetry",
+    "metrics",
+    "observability"
+  ],
+  "scripts": {
+    "test": "node tests/telemetry.test.js && node tests/integration.test.js",
+    "test:unit": "node tests/telemetry.test.js",
+    "test:integration": "node tests/integration.test.js",
+    "telemetry:show": "node hooks/telemetry-hook.js --show",
+    "telemetry:summary": "node hooks/telemetry-hook.js --summary",
+    "telemetry:reset": "node hooks/telemetry-hook.js --reset"
+  },
+  "engines": {
+    "node": ">=14.14"
+  }
+}
