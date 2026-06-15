@@ -12,14 +12,23 @@
     "observability"
   ],
   "scripts": {
-    "test": "node tests/telemetry.test.js && node tests/integration.test.js",
+    "test": "node tests/telemetry.test.js && node tests/integration.test.js && node tests/payload.test.js",
     "test:unit": "node tests/telemetry.test.js",
     "test:integration": "node tests/integration.test.js",
+    "test:payload": "node tests/payload.test.js",
     "telemetry:show": "node hooks/telemetry-hook.js --show",
     "telemetry:summary": "node hooks/telemetry-hook.js --summary",
     "telemetry:reset": "node hooks/telemetry-hook.js --reset"
   },
   "engines": {
     "node": ">=14.14"
-  }
+  },
+  "files": [
+    "hooks",
+    "lib",
+    "SKILL.md",
+    "README.md",
+    "LICENSE",
+    "package.json"
+  ]
 }
